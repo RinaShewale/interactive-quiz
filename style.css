@@ -48,7 +48,6 @@ body {
   display: none !important;
 }
 
-/* HUD Bar */
 .hud-bar {
   display: flex;
   flex-wrap: wrap;
@@ -68,7 +67,6 @@ body {
   gap: 8px;
   font-weight: 800;
   font-size: 1.1rem;
-  letter-spacing: 0.02em;
 }
 
 .brand-icon {
@@ -125,13 +123,8 @@ body {
   background: rgba(255, 255, 255, 0.08);
 }
 
-.xp-pill strong {
-  color: var(--cyan);
-}
-
-.streak-pill strong {
-  color: #fb923c;
-}
+.xp-pill strong { color: var(--cyan); }
+.streak-pill strong { color: #fb923c; }
 
 .icon-btn {
   background: rgba(255, 255, 255, 0.08);
@@ -143,7 +136,6 @@ body {
   font-size: 1rem;
 }
 
-/* Main Cards */
 .card {
   border-radius: 20px;
   padding: 30px;
@@ -184,7 +176,6 @@ h1 {
   margin-bottom: 22px;
 }
 
-/* Roadmap Cards */
 .roadmap-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -221,7 +212,6 @@ h1 {
   color: var(--muted);
 }
 
-/* Buttons */
 .btn {
   border: none;
   border-radius: 12px;
@@ -232,14 +222,8 @@ h1 {
   transition: transform 0.12s ease, box-shadow 0.2s ease, opacity 0.2s ease;
 }
 
-.btn:active:not(:disabled) {
-  transform: scale(0.97);
-}
-
-.btn:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
-}
+.btn:active:not(:disabled) { transform: scale(0.97); }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; }
 
 .btn-glow {
   background: linear-gradient(135deg, #6366f1, #06b6d4);
@@ -263,11 +247,8 @@ h1 {
   color: var(--text);
 }
 
-.full-width {
-  width: 100%;
-}
+.full-width { width: 100%; }
 
-/* Quiz Screen */
 .quiz-top {
   display: flex;
   justify-content: space-between;
@@ -413,26 +394,16 @@ h1 {
   margin-top: 22px;
 }
 
-.live-score {
-  color: var(--muted);
-  font-size: 0.95rem;
-}
+.live-score { color: var(--muted); font-size: 0.95rem; }
+.live-score strong { color: #ffffff; }
 
-.live-score strong {
-  color: #ffffff;
-}
-
-/* Leaderboard */
 .leaderboard-box {
   margin-top: 26px;
   padding-top: 18px;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.leaderboard-box h3 {
-  font-size: 1rem;
-  margin-bottom: 10px;
-}
+.leaderboard-box h3 { font-size: 1rem; margin-bottom: 10px; }
 
 #leaderboard-list {
   list-style: none;
@@ -455,7 +426,6 @@ h1 {
   color: var(--muted);
 }
 
-/* Modals */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -494,9 +464,7 @@ h1 {
   margin: 18px 0;
 }
 
-.stats-row.three-cols {
-  grid-template-columns: repeat(3, 1fr);
-}
+.stats-row.three-cols { grid-template-columns: repeat(3, 1fr); }
 
 .stat-box {
   background: rgba(255, 255, 255, 0.05);
@@ -512,12 +480,8 @@ h1 {
   margin-bottom: 4px;
 }
 
-.stat-box strong {
-  font-size: 1.25rem;
-  color: var(--cyan);
-}
+.stat-box strong { font-size: 1.25rem; color: var(--cyan); }
 
-/* Winner Styles */
 .winner-card {
   border-color: rgba(250, 204, 21, 0.55);
   box-shadow: 0 0 50px rgba(250, 204, 21, 0.2);
@@ -575,10 +539,6 @@ h1 {
 }
 
 @media (max-width: 600px) {
-  .roadmap-grid {
-    grid-template-columns: 1fr;
-  }
-  .level-stepper {
-    display: none;
-  }
+  .roadmap-grid { grid-template-columns: 1fr; }
+  .level-stepper { display: none; }
 }
